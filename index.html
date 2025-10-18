@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vânia Ramos Personalizados</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <h1>Vânia Ramos Personalizados</h1>
+    <p>Caixas, Agendas e Brindes feitos com carinho para cada ocasião</p>
+  </header>
+
+  <!-- Banner -->
+  <section class="banner">
+    <img src="imagens/chá bebe.jpeg" alt="Caixas personalizadas">
+    <img src="imagens/Brinde luxo ben 3.jpeg" alt="Agendas personalizadas">
+     <img src="imagens/Brinde luxo aladin.jpeg" alt="Caixas personalizadas">
+    <img src="imagens/Brinde luxo menina.jpeg" alt="Agendas personalizadas">
+     <img src="imagens/Agenda.jpeg" alt="Caixas personalizadas">
+     <img src="imagens/Jogo.jpg" alt="Caixas personalizadas">
+    <img src="imagens/Brinde luxo ben.jpeg" alt="Agendas personalizadas">
+        <img src="imagens/Namorados.jpeg" alt="Agendas personalizadas">
+
+  </section>
+
+  <!-- Produtos -->
+  <section class="produtos">
+    <h2>Nossos Produtos</h2>
+    <div class="grid-produtos">
+      <div class="produto">
+        <img src="imagens/caixa bem.jpeg" alt="Caixa de Luxo">
+        <h3>Caixas de Luxo</h3>
+        <p>Caixas sofisticadas para presentes especiais.</p>
+        <button class="detalhes-btn" data-produto="1">Mais detalhes</button>
+        <a class="whatsapp" href="https://wa.me/5591981365360?text=Olá! Gostaria de finalizar minha compra da Caixa de Luxo." target="_blank">Finalizar no WhatsApp</a>
+      </div>
+
+      
+      <div class="produto">
+        <img src="imagens/Agenda pay.jpeg" alt="Agenda Personalizada">
+        <h3>Agendas Personalizadas</h3>
+        <p>Agendas únicas para organização com estilo.</p>
+        <button class="detalhes-btn" data-produto="2">Mais detalhes</button>
+        <a class="whatsapp" href="https://wa.me/5591981365360?text=Olá! Gostaria de finalizar minha compra da Agenda Personalizada." target="_blank">Finalizar no WhatsApp</a>
+      </div>
+
+      <div class="produto">
+        <img src="imagens/CAIXA BATIZADO.jpeg" alt="Caixa Temática">
+        <h3>Caixas Temáticas</h3>
+        <p>Perfeitas para datas comemorativas inesquecíveis.</p>
+        <button class="detalhes-btn" data-produto="3">Mais detalhes</button>
+        <a class="whatsapp" href="https://wa.me/5591981365360?text=Olá! Gostaria de finalizar minha compra da Caixa Temática." target="_blank">Finalizar no WhatsApp</a>
+      </div>
+
+      <div class="produto">
+        <img src="imagens/vr ben.jpeg" alt="Brinde Especiai">
+        <h3>Brindes Especiais</h3>
+        <p>Surpreenda em cada detalhe com lembranças únicas.</p>
+        <button class="detalhes-btn" data-produto="4">Mais detalhes</button>
+        <a class="whatsapp" href="https://wa.me/5591981365360?text=Olá! Gostaria de finalizar minha compra do Brinde Especial." target="_blank">Finalizar no WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sobre mim -->
+  <section class="sobre">
+    <div class="sobre-texto">
+      <h2>Sobre Mim</h2>
+      <p>Olá! Eu sou a Vânia, criadora da Vânia Ramos personalizados. Desde que descobri minha paixão pelo artesanato encontrei na personalização uma forma de expressar amor, cuidado e criatividade. Comecei com pequenos projetos feitos à mão. Cada peça é feita com dedicação nos mínimos detalhes, porque eu acredito que o que é feito com amor, toca o coração de quem recebe poís cada detalhe é pensado para tornar momentos inesquecíveis e especiais.</p>
+    </div>
+    <div class="sobre-imagem">
+      <img src="imagens/foto.jpg" alt="Foto sobre mim">
+    </div>
+  </section>
+
+  <!-- Comentários -->
+  <section class="comentarios">
+    <h2>Deixe seu comentário</h2>
+    <form id="form-comentario">
+      <input type="text" id="nome" placeholder="Seu nome" required>
+      <textarea id="mensagem" placeholder="Escreva seu comentário..." required></textarea>
+      <button type="submit">Enviar</button>
+    </form>
+
+    <!-- Lista de comentários -->
+    <div class="lista-comentarios" id="lista-comentarios"></div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>© 2025 Vânia Ramos Personalizados</p>
+    <a href="https://instagram.com/seuinstagram" target="_blank">Instagram</a>
+  </footer>
+
+  <!-- Modal de detalhes -->
+  <div class="modal" id="modal">
+    <div class="modal-conteudo">
+      <span class="fechar">&times;</span>
+      <h3 id="modal-titulo"></h3>
+      <p id="modal-descricao"></p>
+    </div>
+  </div>
+
+  <script>
+    // Modal produtos
+    const detalhes = {
+      1: { titulo: "Caixas de Luxo", descricao: "Feitas à mão com muito carinho, detalhes personalizados para cada cliente, materiais como: Strass, acrilico, fitas, pedrarias, entre outros" },
+      2: { titulo: "Agendas Personalizadas", descricao: "Capas exclusivas, papel de alta qualidade e personalização do seu  jeito, perfeito para presentear quem você ama." },
+      3: { titulo: "Caixas Temáticas", descricao: "Ideal para o Dia das Mães, Namorados, Pais, Aniversários, Batizados e Convites. Um presente direto do seu coração e com o seu jeitinho" },
+      4: { titulo: "Brindes Especiais", descricao: "Pequenos detalhes que encantam e surpreendem em qualquer ocasião, tornando seu evento ainda mais emocionante em todos os detalhes." }
+    };
+
+    const modal = document.getElementById("modal");
+    const modalTitulo = document.getElementById("modal-titulo");
+    const modalDescricao = document.getElementById("modal-descricao");
+    const fechar = document.querySelector(".fechar");
+
+    document.querySelectorAll(".detalhes-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const id = btn.getAttribute("data-produto");
+        modalTitulo.textContent = detalhes[id].titulo;
+        modalDescricao.textContent = detalhes[id].descricao;
+        modal.style.display = "block";
+      });
+    });
+
+    fechar.onclick = () => modal.style.display = "none";
+    window.onclick = e => { if (e.target == modal) modal.style.display = "none"; };
+
+    // Adicionar comentários
+    const form = document.getElementById("form-comentario");
+    const lista = document.getElementById("lista-comentarios");
+
+    form.addEventListener("submit", function(e){
+      e.preventDefault();
+      const nome = document.getElementById("nome").value;
+      const mensagem = document.getElementById("mensagem").value;
+
+      const div = document.createElement("div");
+      div.classList.add("comentario");
+      div.innerHTML = `<strong>${nome}</strong><p>${mensagem}</p>`;
+      lista.prepend(div); // adiciona no topo da lista
+
+      form.reset();
+    });
+  </script>
+</body>
+</html>
